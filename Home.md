@@ -21,6 +21,7 @@ All pages are bilingual. Shared pseudocode uses the glossary from Foundations.
 | 3. Antecipação / Anticipation | [Pursuit](Pursuit), [Evade](Evade), [Wander](Wander) | Prever e explorar / predict and explore |
 | 4. Decisões / Decisions | [Mistura](Weighted-Blend), [Prioridade](Priority-Steering) | Combinar sem perder a intenção / compose intentionally |
 | 5. Ambiente / Environment | [Trajetória](Path-Following), [Obstáculos](Obstacle-Avoidance), [Paredes](Wall-Following) | Usar geometria local / use local geometry |
+| 5b. Segmentos / Segments | [Seguimento contínuo / Continuous path](Continuous-Path) | Projeção finita e alvo por distância / finite projection and arc target |
 | 6. Grupo / Group | [Separação](Separation), [Alinhamento](Alignment), [Coesão](Cohesion), [Flocking](Flocking) | Atualizar o bando simultaneamente / update a flock synchronously |
 | 7. Organização / Organization | [Líder](Leader-Following), [Fila](Queue-Following), [Índice espacial](Spatial-Index) | Seguir e consultar vizinhos / follow and query neighbors |
 | 8. Prática / Practice | [Receitas e diagnóstico](Recipes) | Levar ao Flutter/Flame / use in Flutter and Flame |

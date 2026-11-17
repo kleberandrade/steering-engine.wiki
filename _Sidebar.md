@@ -15,6 +15,7 @@
   - [Priority steering](Priority-Steering)
 - **Navegação / Navigation**
   - [Path following](Path-Following)
+  - [Continuous path](Continuous-Path)
   - [Obstacle avoidance](Obstacle-Avoidance)
   - [Leader following](Leader-Following)
   - [Queue following](Queue-Following)
